@@ -7,6 +7,17 @@
     <itunes:author>ORVEX Editorial FR</itunes:author>
     <description>Guides audio officiels en français pour Smart TV, Firestick, Android TV, Code Downloader 395800 et streaming 4K 50/60fps en France, Belgique, Suisse et Canada.</description>
     <itunes:explicit>false</itunes:explicit>
+        <itunes:image href="https://ismailovich123.github.io/guides/podcast-fr-cover.jpg"/>
+    <image>
+      <url>https://ismailovich123.github.io/guides/podcast-fr-cover.jpg</url>
+      <title>Guides Streaming 4K &amp; Smart TV Francophonie (2026)</title>
+      <link>https://ismailovich123.github.io/guides/</link>
+    </image>
+    <itunes:owner>
+      <itunes:name>ORVEX Editorial FR</itunes:name>
+      <itunes:email>lalabahijaalami@gmail.com</itunes:email>
+    </itunes:owner>
+    <managingEditor>lalabahijaalami@gmail.com (ORVEX Editorial FR)</managingEditor>
     <itunes:category text="Technology"/>
     <pubDate>Thu, 24 Dec 2026 21:17:03 +0000</pubDate>
     <item>
