@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
+  <channel>
+    <title>Guides Streaming 4K &amp; Smart TV Francophonie (2026)</title>
+    <link>https://ismailovich123.github.io/guides/</link>
+    <language>fr-FR</language>
+    <itunes:author>ORVEX Editorial FR</itunes:author>
+    <description>Guides audio officiels en français pour Smart TV, Firestick, Android TV, Code Downloader 395800 et streaming 4K 50/60fps en France, Belgique, Suisse et Canada.</description>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:category text="Technology"/>
+    <pubDate>Thu, 24 Dec 2026 21:17:03 +0000</pubDate>
+    <item>
+      <title>AtlasPro Boutique (2026) — Guide IPTV 4K France &amp; Code Downloader 395800</title>
+      <link>https://atlaspro-boutique.shop</link>
+      <guid isPermaLink="false">atlaspro-boutique.shop-ep1-2026</guid>
+      <pubDate>Thu, 24 Dec 2026 21:17:03 +0000</pubDate>
+      <description>Guide officiel francophone AtlasPro Boutique (https://atlaspro-boutique.shop) : essai gratuit 24h sans carte bancaire, installation HotPlayer (code Downloader 395800) sur Firestick/Android TV/Smart TV et réglages 4K 50/60fps sans coupure.</description>
+      <itunes:summary>Guide complet AtlasPro Boutique : https://atlaspro-boutique.shop | Essai 24h gratuit : https://atlaspro-boutique.shop/trial.html</itunes:summary>
+      <itunes:duration>04:15</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+  </channel>
+</rss>
