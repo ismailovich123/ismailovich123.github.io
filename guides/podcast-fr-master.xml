@@ -90,5 +90,15 @@
       <itunes:duration>04:15</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
+      <item>
+      <title>RG IPTV FR (2026) — Guide IPTV 4K France &amp; Code Downloader 395800</title>
+      <link>https://rgiptv.shop</link>
+      <guid isPermaLink="false">rgiptv.shop-ep1-2026</guid>
+      <pubDate>Sat, 26 Dec 2026 02:27:42 +0000</pubDate>
+      <description>Guide officiel francophone RG IPTV FR (https://rgiptv.shop) : essai gratuit 24h sans carte bancaire, installation HotPlayer (code Downloader 395800) sur Firestick/Android TV/Smart TV et réglages 4K 50/60fps sans coupure.</description>
+      <itunes:summary>Guide complet RG IPTV FR : https://rgiptv.shop | Essai 24h gratuit : https://rgiptv.shop/trial.html</itunes:summary>
+      <itunes:duration>04:15</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
   </channel>
 </rss>
